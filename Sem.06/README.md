@@ -47,8 +47,8 @@ int arr[n]; // грешка!
 > GCC и Clang приемат `int arr[n]` като разширение на езика (variable length array), но това **не е** стандартен C++. Visual Studio дава грешка при компилация, затова не използваме този запис.
 
 ```c++
-const int SIZE = 4;
-int arr[SIZE]; //ok!
+const int size = 4;
+int arr[size]; //ok!
 ```
 
 ![array-representation](00-images/Array-Representation.png)
@@ -99,11 +99,11 @@ void Increment(int arr[], int size) {
 }
 
 int main() {
-    const int SIZE = 4;
-    int arr[SIZE]{ 1, 2, 3, 4 };
+    const int size = 4;
+    int arr[size]{ 1, 2, 3, 4 };
 
-    Increment(arr, SIZE);
-    Print(arr, SIZE); // 2 3 4 5
+    Increment(arr, size);
+    Print(arr, size); // 2 3 4 5
 
     return 0;
 }
@@ -128,11 +128,11 @@ void Increment(int* arr, int size) {
 }
 
 int main() {
-    const int SIZE = 4;
-    int arr[SIZE]{ 1, 2, 3, 4 };
+    const int size = 4;
+    int arr[size]{ 1, 2, 3, 4 };
 
-    Increment(arr, SIZE);
-    Print(arr, SIZE); // 2 3 4 5
+    Increment(arr, size);
+    Print(arr, size); // 2 3 4 5
 
     return 0;
 }
@@ -184,9 +184,9 @@ cube[2][1][0] // конкретен елемент (индекс 0 от реда
 
 Решенията са в [`01-Solutions`](01-Solutions).
 
-- Въвеждане и отпечатване на масив. ([Task 01](01-Solutions/Task01.cpp))
-- Линейно търсене в масив. ([Task 02](01-Solutions/Task02.cpp))
-- Обръщане на масив. ([Task 03](01-Solutions/Task03.cpp))
-- Сортиране по метода на мехурчето (Bubble Sort). ([Task 04](01-Solutions/Task04.cpp))
-- Двоично търсене в сортиран масив. ([Task 05](01-Solutions/Task05.cpp))
-- Всички прости числа до n чрез [решето на Ератостен](https://bg.wikipedia.org/wiki/Решето_на_Ератостен). ([Task 06](01-Solutions/Task06.cpp))
+- Въвеждане и отпечатване на масив. ([task_01](01-Solutions/task_01.cpp))
+- Линейно търсене в масив. ([task_02](01-Solutions/task_02.cpp))
+- Обръщане на масив. ([task_03](01-Solutions/task_03.cpp))
+- Сортиране по метода на мехурчето (Bubble Sort). ([task_04](01-Solutions/task_04.cpp))
+- Двоично търсене в сортиран масив. ([task_05](01-Solutions/task_05.cpp))
+- Всички прости числа до n чрез [решето на Ератостен](https://bg.wikipedia.org/wiki/Решето_на_Ератостен). ([task_06](01-Solutions/task_06.cpp))

@@ -12,11 +12,11 @@ int LinearSearch(const int* arr, int size, int number) {
 }
 
 int main() {
-    const int Size = 5;
-    int arr[Size] = {7, 3, 9, 3, 1};
+    const int size = 5;
+    int arr[size] = {7, 3, 9, 3, 1};
 
-    std::cout << LinearSearch(arr, Size, 3) << std::endl; // 1
-    std::cout << LinearSearch(arr, Size, 5) << std::endl; // -1
+    std::cout << LinearSearch(arr, size, 3) << std::endl; // 1
+    std::cout << LinearSearch(arr, size, 5) << std::endl; // -1
 
     return 0;
 }

@@ -2,7 +2,7 @@
 
 // Prints all primes p with p <= n.
 // Input: n (0 <= n <= 1000)
-const int MaxN = 1000;
+const int kMaxN = 1000;
 
 void InitArray(bool* arr, int size, bool value) {
     for (int i = 0; i < size; i++) {
@@ -41,9 +41,9 @@ void PrintPrimes(const bool* isPrime, int size) {
 }
 
 int main() {
-    bool isPrime[MaxN + 1];
+    bool isPrime[kMaxN + 1];
 
-    int n;
+    int n = 0;
     std::cin >> n;
 
     // Indices 0..n, so the array needs n + 1 elements

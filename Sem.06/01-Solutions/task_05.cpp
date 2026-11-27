@@ -24,11 +24,11 @@ int BinarySearch(const int* arr, int size, int x) {
 }
 
 int main() {
-    const int Size = 7;
-    int arr[Size] = {1, 3, 5, 7, 9, 11, 13};
+    const int size = 7;
+    int arr[size] = {1, 3, 5, 7, 9, 11, 13};
 
-    std::cout << BinarySearch(arr, Size, 9) << std::endl; // 4
-    std::cout << BinarySearch(arr, Size, 4) << std::endl; // -1
+    std::cout << BinarySearch(arr, size, 9) << std::endl; // 4
+    std::cout << BinarySearch(arr, size, 4) << std::endl; // -1
 
     return 0;
 }

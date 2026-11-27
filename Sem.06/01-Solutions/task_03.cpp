@@ -21,11 +21,11 @@ void PrintArray(const int* arr, int size) {
 }
 
 int main() {
-    const int Size = 5;
-    int arr[Size] = {1, 2, 3, 4, 5};
+    const int size = 5;
+    int arr[size] = {1, 2, 3, 4, 5};
 
-    ReverseArray(arr, Size);
-    PrintArray(arr, Size); // 5 4 3 2 1
+    ReverseArray(arr, size);
+    PrintArray(arr, size); // 5 4 3 2 1
 
     return 0;
 }
